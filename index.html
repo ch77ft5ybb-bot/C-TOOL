@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#111827" />
   <title>C-TOOL</title>
   <link rel="manifest" href="manifest.json" />
-  <link rel="stylesheet" href="styles-v2.1.css" />
+  <link rel="stylesheet" href="styles-v2.2.css" />
   <link rel="apple-touch-icon" href="icon.svg" />
 </head>
 <body>
@@ -15,7 +15,7 @@
       <div class="brand-main">
         <div class="title-row">
           <h1>C-TOOL</h1>
-          <span class="version">v2.1</span>
+          <span class="version">v2.2</span>
         </div>
         <p>制御・計装計算ツール <span class="gw-badge">GW</span></p>
       </div>
@@ -57,6 +57,9 @@
         </button>
         <button class="menu-card" data-view="pt100View">
           <span class="icon">🌡️</span><span>測温抵抗体換算</span><small>温度 ↔ 抵抗値</small>
+        </button>
+        <button class="menu-card" data-view="distanceView">
+          <span class="icon">📏</span><span>距離換算</span><small>mm / m / km / inch / ft</small>
         </button>
         <button class="menu-card" data-view="timerView">
           <span class="icon">⏱️</span><span>時間換算</span><small>ms / 秒 / 分 / 時間 / 日</small>
@@ -523,6 +526,11 @@
     </section>
 
 
+    <section id="distanceView" class="view">
+      <div class="section-head"><button class="back-btn" data-view="homeView">←</button><div><h2>距離換算</h2><p>長さ・距離を各単位へ一括換算</p></div></div>
+      <div class="panel"><label for="distanceValue">距離</label><div class="two-col"><input id="distanceValue" type="text" inputmode="decimal" value="1" autocomplete="off"><select id="distanceUnit" aria-label="入力単位"><option value="um">マイクロメートル (µm)</option><option value="mm">ミリメートル (mm)</option><option value="cm">センチメートル (cm)</option><option value="m" selected>メートル (m)</option><option value="km">キロメートル (km)</option><option value="in">インチ (in)</option><option value="ft">フィート (ft)</option><option value="yd">ヤード (yd)</option><option value="mi">マイル (mi)</option></select></div>
+      <div class="conversion-list"><div class="conv-row"><span>マイクロメートル (µm)</span><strong id="distance_um">—</strong></div><div class="conv-row"><span>ミリメートル (mm)</span><strong id="distance_mm">—</strong></div><div class="conv-row"><span>センチメートル (cm)</span><strong id="distance_cm">—</strong></div><div class="conv-row"><span>メートル (m)</span><strong id="distance_m">—</strong></div><div class="conv-row"><span>キロメートル (km)</span><strong id="distance_km">—</strong></div><div class="conv-row"><span>インチ (in)</span><strong id="distance_in">—</strong></div><div class="conv-row"><span>フィート (ft)</span><strong id="distance_ft">—</strong></div><div class="conv-row"><span>ヤード (yd)</span><strong id="distance_yd">—</strong></div><div class="conv-row"><span>マイル (mi)</span><strong id="distance_mi">—</strong></div></div><p class="note">1 in = 25.4 mm、1 ft = 0.3048 m。配管の呼び径は実寸とは異なります。</p></div>
+    </section>
     <section id="timerView" class="view">
       <div class="section-head">
         <button class="back-btn" data-view="homeView">←</button>
@@ -613,6 +621,6 @@
 
   </main>
 
-  <script src="app-v2.1.js"></script>
+  <script src="app-v2.2.js"></script>
 </body>
 </html>
