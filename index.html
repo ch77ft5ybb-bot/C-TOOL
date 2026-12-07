@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#111827" />
   <title>C-TOOL</title>
   <link rel="manifest" href="manifest.json" />
-  <link rel="stylesheet" href="styles-v2.0.css" />
+  <link rel="stylesheet" href="styles-v2.1.css" />
   <link rel="apple-touch-icon" href="icon.svg" />
 </head>
 <body>
@@ -15,7 +15,7 @@
       <div class="brand-main">
         <div class="title-row">
           <h1>C-TOOL</h1>
-          <span class="version">v2.0</span>
+          <span class="version">v2.1</span>
         </div>
         <p>制御・計装計算ツール <span class="gw-badge">GW</span></p>
       </div>
@@ -509,11 +509,6 @@
         <div><h2>測温抵抗体換算</h2><p>Pt100 / JPt100 / Ni508.4Ω</p></div>
       </div>
       <div class="panel">
-        <label>測温抵抗体の種類</label>
-        <div class="segmented" id="rtdTypes">
-          <button class="seg active" data-rtd="pt">Pt100</button><button class="seg" data-rtd="jpt">JPt100</button><button class="seg" data-rtd="ni">Ni508.4Ω</button>
-        </div>
-        <p class="note" id="rtdRange"></p>
         <label>計算方向</label>
         <div class="segmented">
           <button id="ptTempToRBtn" class="seg active">温度 → 抵抗</button>
@@ -521,9 +516,7 @@
         </div>
         <label id="ptInputLabel" for="ptInput">温度</label>
         <div class="input-with-unit"><input id="ptInput" type="text" inputmode="text" step="any" value="0"><span id="ptInputUnit">℃</span></div>
-        <div class="result-card">
-          <span>換算結果</span><strong id="ptResult">100.000 Ω</strong><em id="ptNote"></em>
-        </div>
+        <label>換算結果</label>
         <div class="conversion-list" id="rtdCompare"></div>
         <p class="note">Pt100：IEC 60751式。JPt100・Ni508.4Ω：渡辺電機工業の抵抗値表（主に10℃間隔）を線形補間した参考値。実機の特性・許容差を確認してください。</p>
       </div>
@@ -620,6 +613,6 @@
 
   </main>
 
-  <script src="app-v2.0.js"></script>
+  <script src="app-v2.1.js"></script>
 </body>
 </html>
