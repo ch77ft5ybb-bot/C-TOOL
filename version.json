@@ -1,5 +1,5 @@
 {
-  "version": "1.8",
-  "build": "plc-source-device-sync",
-  "released": "2026-09-09"
+  "version": "1.9",
+  "build": "rtd-sensor-switch",
+  "released": "2026-12-07"
 }
